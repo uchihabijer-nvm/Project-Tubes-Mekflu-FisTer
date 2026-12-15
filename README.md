@@ -47,7 +47,7 @@ Grafik hasil simulasi akan ditampilkan pada bagian ini.
 ## Struktur Proyek
 
 ```text
-analisis-aerodinamika-payung/
+project-tubes-mekflu-fister/
 ├── paper/
 ├── src/
 ├── data/
