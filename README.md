@@ -66,7 +66,7 @@ analisis-aerodinamika-payung/
 
 ## Referensi
 
-Referensi ilmiah dicantumkan dalam naskah paper pada folder `paper/`.
+Referensi ilmiah dicantumkan dalam naskah paper pada folder [📄 Baca atau Unduh Paper (PDF)](paper/Analisis_Aerodinamika_Payung.pdf).
 
 ---
 
