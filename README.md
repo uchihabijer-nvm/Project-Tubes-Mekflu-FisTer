@@ -25,29 +25,7 @@ Parameter dasar:
 
 ### Persamaan yang Digunakan
 
-Tekanan dinamis:
-
-\[
-q = \frac{1}{2}\rho V^2
-\]
-
-Gaya hambat:
-
-\[
-F_D = \frac{1}{2}\rho V^2 D^2 C_D
-\]
-
-Gaya angkat:
-
-\[
-F_L = \frac{1}{2}\rho V^2 D^2 C_L
-\]
-
-Resultan gaya:
-
-\[
-F_R = \sqrt{F_D^2 + F_L^2}
-\]
+![Persamaan Matematika](persamaan.png)
 
 ## Teknologi
 
