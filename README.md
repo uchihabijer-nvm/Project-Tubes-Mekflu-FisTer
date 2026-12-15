@@ -39,10 +39,10 @@ Parameter dasar:
 Grafik hasil simulasi akan ditampilkan pada bagian ini.
 
 ### Tekanan Dinamis
-![Grafik Tekanan Dinamis](dynamic_pressure.png)
+![Grafik Tekanan Dinamis](plot/dynamic_pressure.png)
 
 ### Gaya Aerodinamika
-![Grafik Gaya Aerodinamika](aerodynamic_forces.png)
+![Grafik Gaya Aerodinamika](plot/aerodynamic_forces.png)
 
 ## Struktur Proyek
 
